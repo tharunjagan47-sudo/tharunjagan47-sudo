@@ -1,64 +1,139 @@
-<!-- ═══════════════════════════════════════════════════════════════════════════
-     ██╗  ██╗██╗   ██╗██████╗ ███████╗██████╗     ███████╗██╗   ██╗███╗   ██╗██╗  ██╗██╗   ██╗
-     ██║  ██║╚██╗ ██╔╝██╔══██╗██╔════╝██╔══██╗    ██╔════╝██║   ██║████╗  ██║██║ ██╔╝╚██╗ ██╔╝
-     ███████║ ╚████╔╝ ██████╔╝█████╗  ██████╔╝    █████╗  ██║   ██║██╔██╗ ██║█████╔╝  ╚████╔╝ 
-     ██╔══██║  ╚██╔╝  ██╔═══╝ ██╔══╝  ██╔══██╗    ██╔══╝  ██║   ██║██║╚██╗██║██╔═██╗   ╚██╔╝  
-     ██║  ██║   ██║   ██║     ███████╗██║  ██║    ██║     ╚██████╔╝██║ ╚████║██║  ██╗   ██║   
-     ╚═╝  ╚═╝   ╚═╝   ╚═╝     ╚══════╝╚═╝  ╚═╝    ╚═╝      ╚═════╝ ╚═╝  ╚═══╝╚═╝  ╚═╝   ╚═╝   
-   ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- ═══════════════════════ HEADER ═══════════════════════ -->
 
 <div align="center">
 
-<!-- NEON RGB / CYBER WAVE HEADER -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=265&color=0:09090B,25:581C87,55:C026D3,85:EC4899,100:22D3EE&text=THARUN%20J&fontSize=78&fontColor=FFFFFF&animation=twinkling&fontAlignY=45&desc=%E2%9A%A1%20AI%20%26%20DATA%20SCIENCE%20%7C%20KOTLIN%20%26%20COMPOSE%20%7C%20LOCAL%20LLMs%20%7C%20GAMING%20%26%20CODE%20%E2%9A%A1&descSize=16&descAlignY=68&descColor=F5D0FE&stroke=E879F9&strokeWidth=2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1E1B4B,50:7E22CE,100:D946EF&text=THARUN%20J&fontSize=72&fontColor=FFFFFF&animation=fadeIn&fontAlignY=46&desc=Full-Stack%20Android%20%7C%20AI%20%26%20Backend%20Engineer&descSize=18&descAlignY=67&descColor=F0ABFC" width="100%" />
 
 <br/>
 
-<!-- MULTI-LINE FUNKY TYPING BANNER -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2400&pause=700&color=F0ABFC&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=85&lines=%F0%9F%8E%AE+PRESS+START+TO+COMPILE+%7C+THARUN+J;%F0%9F%9A%80+CRAFTING+DIAWELL+%26+DIVA+AI+WITH+LOCAL+LLMs;%E2%9A%A1+ANDROID+%2B+BACKEND+%2B+FUNKY+UI+ENGINEERING" alt="Funky Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=C084FC&center=true&vCenter=true&repeat=true&width=720&height=42&lines=Building+DiaWell+%26+DIVA+AI;Kotlin+%2B+Jetpack+Compose+%2B+Local+LLMs;Clean+APIs%2C+Responsive+UI+%26+Real+Products" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- SOCIAL & STATUS BADGES -->
 <a href="https://github.com/tharunjagan47-sudo">
-  <img src="https://img.shields.io/badge/GITHUB-THARUNJAGAN47--SUDO-120826?style=for-the-badge&logo=github&logoColor=E879F9"/>
+  <img src="https://img.shields.io/badge/GitHub-tharunjagan47--sudo-0D0F18?style=for-the-badge&logo=github&logoColor=C084FC"/>
 </a>
 <a href="https://www.linkedin.com/in/tharun-j-804546442">
-  <img src="https://img.shields.io/badge/LINKEDIN-THARUN%20J-120826?style=for-the-badge&logo=linkedin&logoColor=22D3EE"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Tharun%20J-0D0F18?style=for-the-badge&logo=linkedin&logoColor=D946EF"/>
 </a>
 <a href="mailto:tharunjagan47@gmail.com">
-  <img src="https://img.shields.io/badge/GMAIL-PING%20ME-120826?style=for-the-badge&logo=gmail&logoColor=F472B6"/>
+  <img src="https://img.shields.io/badge/Email-tharunjagan47@gmail.com-0D0F18?style=for-the-badge&logo=gmail&logoColor=F0ABFC"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=tharunjagan47-sudo&style=for-the-badge&color=A855F7&label=PLAYERS+VISITED"/>
-<img src="https://img.shields.io/badge/VIBE-CHAOTIC%20GENIUS-EC4899?style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=tharunjagan47-sudo&style=for-the-badge&color=7E22CE&label=VIEWS"/>
 
 </div>
 
-<!-- ANIMATED LASER DIVIDER -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+---
 
-<!-- ═══════════════════════ PLAYER 1 / ABOUT & ARCADE RIG ═══════════════════════ -->
+<!-- ═══════════════════════ ABOUT ═══════════════════════ -->
 
-## `👾 01` / PLAYER ONE — LOADOUT & VIBE
+## `01` / ABOUT
 
 <table>
 <tr>
-<td width="54%" valign="top">
+<td width="58%" valign="top">
 
-### ⚡ `player_profile.json`
+I'm **Tharun**, an AI & Data Science student and developer focused on building practical software, smooth mobile interfaces, and local AI systems.
 
-```json
-{
-  "gamertag": "Tharun J",
-  "class": "AI & Data Science Undergrad + Full-Stack Builder",
-  "quest": "Shipping DiaWell & DIVA AI Assistant",
-  "mana_boosters": [
-    "Kotlin & Jetpack Compose",
-    "Ollama (qwen2.5:3b) + nomic-embed-text",
-    "Python / FastAPI / PHP / MySQL",
-    "Dark Mode UI + Micro-Interactions"
-  ],
-  "cheat_code": "Caffeine + Late-Night Builds + Clean Architecture"
-}
+- 📱 **Android:** Kotlin, Jetpack Compose, Material 3, StateFlow & Retrofit 2
+- 🤖 **AI & LLMs:** Ollama (`qwen2.5:3b`, `nomic-embed-text`) & RAG workflows
+- ⚙️ **Backend:** Python, FastAPI, PHP & MySQL REST APIs
+- 🎨 **UI Craft:** Minimalist dark themes, responsive layouts & Figma-to-code workflows
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="92%" alt="Coding Animation" />
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
+
+## `02` / TECH STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=kotlin,python,java,php,js,html,css,mysql&theme=dark" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=androidstudio,fastapi,figma,git,github,vscode,postman,linux&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/OLLAMA%20LOCAL%20LLMs-0D0F18?style=for-the-badge&logo=ollama&logoColor=C084FC"/>
+<img src="https://img.shields.io/badge/JETPACK%20COMPOSE-0D0F18?style=for-the-badge&logo=jetpackcompose&logoColor=D946EF"/>
+<img src="https://img.shields.io/badge/RAG%20%26%20EMBEDDINGS-0D0F18?style=for-the-badge&logo=databricks&logoColor=F0ABFC"/>
+
+</div>
+
+---
+
+<!-- ═══════════════════════ FEATURED PROJECT ═══════════════════════ -->
+
+## `03` / FEATURED PROJECT
+
+<div align="center">
+
+### 🩺 DiaWell & DIVA AI
+**Diabetes & Daily Wellness Companion with Local AI Assistant**
+
+</div>
+
+- **DiaWell App:** Glucose tracking, food & nutrition insights, medication reminders, PDF reports, and responsive UI across phones, foldables, and tablets.
+- **DIVA Assistant:** Voice and chat health assistant powered by local Ollama models with an animated mascot.
+- **Backend & Data:** Connected to PHP/Python & MySQL services for reliable data and AI responses.
+
+<div align="center">
+
+<br/>
+
+<a href="https://github.com/tharunjagan47-sudo/diawell_backend">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=tharunjagan47-sudo&repo=diawell_backend&bg_color=0D0F18&title_color=C084FC&icon_color=D946EF&text_color=F8FAFC&border_color=7E22CE" />
+</a>
+
+</div>
+
+---
+
+<!-- ═══════════════════════ STATS & ACTIVITY ═══════════════════════ -->
+
+## `04` / STATS & ACTIVITY
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tharunjagan47-sudo&show_icons=true&hide_border=true&bg_color=0D0F18&title_color=C084FC&icon_color=D946EF&text_color=F8FAFC&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=tharunjagan47-sudo&theme=transparent&hide_border=true&background=0D0F18&ring=C084FC&fire=D946EF&currStreakLabel=F0ABFC" />
+
+<br/><br/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tharunjagan47-sudo&layout=compact&hide_border=true&bg_color=0D0F18&title_color=C084FC&text_color=F8FAFC" />
+
+<img width="50%" src="https://github-profile-trophy.vercel.app/?username=tharunjagan47-sudo&theme=radical&no-frame=true&no-bg=true&margin-w=6&row=1&column=3" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tharunjagan47-sudo&bg_color=0D0F18&color=C084FC&line=9333EA&point=F0ABFC&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%"/>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/tharunjagan47-sudo/tharunjagan47-sudo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+<!-- ═══════════════════════ FOOTER ═══════════════════════ -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D946EF,50:7E22CE,100:1E1B4B&height=115&section=footer"/>
+
+</div>
